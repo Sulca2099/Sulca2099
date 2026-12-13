@@ -1,6 +1,6 @@
 - Hi, I’m @Sulca2099,
 - My private info is not shared, talk to me on comments,
-- Fun fact: Mice can’t barf.
+- Fun fact: Mice can’t barf. (as you can see I am very Cringe)
 - coding since about 2021
 - I work off a iPad for some reason
 - ihst si a siala
